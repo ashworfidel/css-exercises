@@ -1,1 +1,23 @@
 /* Add CSS Styling */
+
+.odd {
+    background-color: #f097ca;
+    font-family: Verdana, Geneva, sans-serif;
+    }
+
+.odd1 {
+    background-color: #f097ca;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 24px;
+}
+
+#even1 {
+color: blue;
+font-size: 36px;
+}
+
+#even2 {
+    background-color: #0de475;
+    font-size: 24px;
+    font-weight: bold;
+}
